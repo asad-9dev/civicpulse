@@ -1,5 +1,33 @@
 [
   {
+    "id": "yrdsb-2026-12-01-finance-committee-public-session",
+    "boardSlug": "yrdsb",
+    "meetingDate": "2026-12-01",
+    "committeeName": "Finance Committee - Public Session",
+    "title": "YRDSB Shares 2027-2028 Budget Timeline and Upcoming Public Consultation",
+    "urgencyScore": 3,
+    "townsAffected": [
+      "Aurora",
+      "East Gwillimbury",
+      "Georgina",
+      "King",
+      "Markham",
+      "Newmarket",
+      "Richmond Hill",
+      "Vaughan"
+    ],
+    "category": "Budget",
+    "executiveSummary": [
+      "Trustees will discuss the development process and timeline for the 2027-2028 York Region District School Board budget.",
+      "The board notes anticipated financial pressures due to declining student enrolment for the upcoming school year.",
+      "Families can provide input through an anonymous budget survey available from February 1 to February 26, 2027."
+    ],
+    "studentParentImpact": "York Region District School Board families and students in Aurora have an opportunity to help shape the upcoming school year's spending plan amidst declining enrolment and financial pressures. Parents and students can share their priorities on educational technology, special education, mental health supports, and other key areas by completing the anonymous budget survey when it opens on February 1, 2027. Additionally, a public budget consultation webinar will be held in February 2027, where participants can submit questions and feedback by emailing budget@yrdsb.ca.",
+    "policyChanges": "No new policies or procedures are up for creation, revision, or rescinding on this agenda.",
+    "originalPdfUrl": "https://yrdsb.civicweb.net/document/198640",
+    "summarySource": "gemini"
+  },
+  {
     "id": "yrdsb-2026-11-24-governance-committee-public-session",
     "boardSlug": "yrdsb",
     "meetingDate": "2026-11-24",
