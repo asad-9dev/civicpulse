@@ -1,5 +1,24 @@
 [
   {
+    "id": "yrdsb-2026-12-03-joint-peac-eiac-advisory-committee-meeti",
+    "boardSlug": "yrdsb",
+    "meetingDate": "2026-12-03",
+    "committeeName": "JOINT PEAC/EIAC Advisory Committee Meeting",
+    "title": "YRDSB Advisory Committees to Discuss Cyber Security and Policies",
+    "urgencyScore": 1,
+    "townsAffected": [],
+    "category": "Policy",
+    "executiveSummary": [
+      "York Region District School Board advisory committees will hear a presentation on cyber security on December 3, 2026.",
+      "Members will also review board policies currently open for public comment.",
+      "Staff and trustees will present updates on board initiatives and equity efforts."
+    ],
+    "studentParentImpact": "At the upcoming joint advisory committee meeting, York Region District School Board staff will deliver a presentation on cyber security. Families and students in Aurora can gain insight into how the board manages digital safety and protects student information. Committee members will also review policies currently open for comment, providing an opportunity for parent and equity perspectives to be included in board policy reviews. Parents and community members can watch the meeting online through the board's public video stream.",
+    "policyChanges": "The agenda lists policy updates for review and comment, but does not name specific policies up for revision or approval.",
+    "originalPdfUrl": "https://yrdsb.civicweb.net/document/198646",
+    "summarySource": "gemini"
+  },
+  {
     "id": "yrdsb-2026-12-01-finance-committee-public-session",
     "boardSlug": "yrdsb",
     "meetingDate": "2026-12-01",
