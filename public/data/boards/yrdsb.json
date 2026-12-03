@@ -19,6 +19,34 @@
     "summarySource": "gemini"
   },
   {
+    "id": "yrdsb-2026-12-08-board-meeting-public-session",
+    "boardSlug": "yrdsb",
+    "meetingDate": "2026-12-08",
+    "committeeName": "Board Meeting - Public Session",
+    "title": "YRDSB trustees to vote on annual financial audit and policy updates",
+    "urgencyScore": 2,
+    "townsAffected": [
+      "Aurora",
+      "East Gwillimbury",
+      "Georgina",
+      "King",
+      "Markham",
+      "Newmarket",
+      "Richmond Hill",
+      "Vaughan"
+    ],
+    "category": "Policy",
+    "executiveSummary": [
+      "Trustees will vote on approving the York Region District School Board 2025-2026 audited financial statements.",
+      "Trustees will consider final approval for updated policies on electronic meeting participation and employee leaves.",
+      "Staff will update trustees on upcoming Grade 9 math assessments, high-performance athlete applications and secondary exam dates."
+    ],
+    "studentParentImpact": "York Region District School Board families should take note of several key dates and updates coming up in January. High-performance student-athletes must submit their 2027-2028 timetable accommodation applications to their school by January 8, 2027. Grade 9 students will write their provincial EQAO mathematics assessment between January 12 and January 22, 2027, which counts toward their final mark. Most secondary school formal examinations and culminating activities will take place from January 25 to January 29, 2027. Parents and students can stay informed by reviewing official school communications or contacting their school principal with questions regarding exam schedules and program requirements.",
+    "policyChanges": "Trustees will vote on final approval for Policy #215.0 (Electronic Participation) and Policy #570.0 (Pregnancy/Parental/Adoption/Infant/Child Care Leaves). Additionally, Policy #220.0 (Trustee Services) and Policy #532.0 (Recruitment and Promotion) will be released for six months of public comment.",
+    "originalPdfUrl": "https://yrdsb.civicweb.net/document/198701",
+    "summarySource": "gemini"
+  },
+  {
     "id": "yrdsb-2026-12-03-joint-peac-eiac-advisory-committee-meeti",
     "boardSlug": "yrdsb",
     "meetingDate": "2026-12-03",
